@@ -1,0 +1,17 @@
+.bloque{
+    display: inline-block;
+    margin:10px;
+    
+}
+.controlParrafo{
+    overflow: auto;
+    height: 200px;
+}
+
+.cuadrar{
+    margin: auto;
+    width: 70%;
+}
+h1{
+    text-align: center;
+}
