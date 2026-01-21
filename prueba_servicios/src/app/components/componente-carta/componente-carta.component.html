@@ -6,5 +6,6 @@
     <h5>{{componente.nombre}}</h5>
     <p class="card-text">{{componente.definicion}}</p>
   </div>
+  <button type="button" class="btn" [routerLink]="['/pantalla', componente.foto,componente.nombre,componente.definicion]">Saber más</button>
 </div>
 </div>
